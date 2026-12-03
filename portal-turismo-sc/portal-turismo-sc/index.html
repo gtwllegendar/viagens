@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portal Oficial de Turismo de Santa Catarina - Destinos, roteiros, vídeos e informações estatísticas para planejar sua viagem.">
+  <meta name="author" content="Gabriel Fratin Lagni">
+  <title>Visita SC — Portal de Turismo de Santa Catarina</title>
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navbarPortal" data-bs-offset="90" tabindex="0">
+  <nav class="navbar navbar-expand-lg navbar-dark bg-sc-dark sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+        <span class="brand-logo d-inline-flex align-items-center justify-content-center rounded-3">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M3 17L8.5 9.5L13 14.5L16.5 10.5L21 17H3Z" fill="#ffffff"/>
+            <circle cx="17.5" cy="6.5" r="2.2" fill="#ffd166"/>
+            <path d="M2 19.5C4.5 18.2 7 18.2 9.5 19.5C12 20.8 14.5 20.8 17 19.5C19.5 18.2 21 18.5 22 19.2" stroke="#64dfdf" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <div class="lh-1">
+          <span class="fw-bold d-block brand-title">Visita SC</span>
+          <small class="brand-subtitle text-white-50">Secretaria de Turismo de Santa Catarina</small>
+        </div>
+      </a>
+
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPortal" aria-controls="navbarPortal" aria-expanded="false" aria-label="Alternar navegação">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarPortal">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center gap-lg-1">
+          <li class="nav-item">
+            <a class="nav-link active" href="#inicio">Início</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#destinos">Destinos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#videos">Vídeos</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#informacoes">Informações</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contato">Contato</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <header id="inicio">
+    <div id="carouselDestaques" class="carousel slide carousel-fade" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselDestaques" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1 - Praia do Rosa"></button>
+        <button type="button" data-bs-target="#carouselDestaques" data-bs-slide-to="1" aria-label="Slide 2 - Beto Carrero World"></button>
+        <button type="button" data-bs-target="#carouselDestaques" data-bs-slide-to="2" aria-label="Slide 3 - Serra do Rio do Rastro"></button>
+        <button type="button" data-bs-target="#carouselDestaques" data-bs-slide-to="3" aria-label="Slide 4 - Balneário Camboriú"></button>
+      </div>
+
+      <div class="carousel-inner">
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <img src="assets/img/praia-do-rosa.jpg" class="d-block w-100 carousel-img" alt="Vista panorâmica da Praia do Rosa em Imbituba, Santa Catarina">
+          <div class="carousel-overlay"></div>
+          <div class="carousel-caption text-start container">
+            <span class="badge bg-sc-teal mb-2 px-3 py-2 rounded-pill">Litoral Sul • Imbituba</span>
+            <h1 class="display-5 fw-bold">Praia do Rosa</h1>
+            <p class="lead mb-3 col-lg-7">Uma das baías mais bonitas do mundo, combinando ondas para surfe, trilhas ecológicas e observação de baleias-francas.</p>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <img src="assets/img/beto-carrero.jpg" class="d-block w-100 carousel-img" alt="Castelo colorido e montanha-russa do Beto Carrero World em Penha">
+          <div class="carousel-overlay"></div>
+          <div class="carousel-caption text-start container">
+            <span class="badge bg-sc-accent text-dark mb-2 px-3 py-2 rounded-pill">Diversão • Penha</span>
+            <h2 class="display-5 fw-bold">Beto Carrero World</h2>
+            <p class="lead mb-3 col-lg-7">O maior parque temático da América Latina, reunindo montanhas-russas radicais, shows ao vivo e áreas temáticas inesquecíveis.</p>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <img src="assets/img/serra-rio-do-rastro.jpg" class="d-block w-100 carousel-img" alt="Curvas da Serra do Rio do Rastro em Santa Catarina">
+          <div class="carousel-overlay"></div>
+          <div class="carousel-caption text-start container">
+            <span class="badge bg-success mb-2 px-3 py-2 rounded-pill">Serra Catarinense • Bom Jardim da Serra</span>
+            <h2 class="display-5 fw-bold">Serra do Rio do Rastro</h2>
+            <p class="lead mb-3 col-lg-7">Estrada cênica com mais de 280 curvas entre paredões rochosos, mirantes nas nuvens e clima de altitude único no Brasil.</p>
+          </div>
+        </div>
+
+        <!-- Slide 4 -->
+        <div class="carousel-item">
+          <img src="assets/img/balneario-camboriu.jpg" class="d-block w-100 carousel-img" alt="Orla de Balneário Camboriú com edifícios à beira-mar">
+          <div class="carousel-overlay"></div>
+          <div class="carousel-caption text-start container">
+            <span class="badge bg-primary mb-2 px-3 py-2 rounded-pill">Litoral Centro-Norte • Balneário Camboriú</span>
+            <h2 class="display-5 fw-bold">Balneário Camboriú</h2>
+            <p class="lead mb-3 col-lg-7">Skyline moderno à beira-mar, teleférico do Parque Unipraias, roda-gigante e gastronomia para todas as estações.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselDestaques" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselDestaques" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Próximo</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="destinos" class="py-5 bg-light">
+      <div class="container py-lg-3">
+        <div class="row align-items-end mb-4 gy-3">
+          <div class="col-lg-7">
+            <span class="text-uppercase fw-bold text-sc-primary small ls-1">Explore Santa Catarina</span>
+            <h2 class="display-6 fw-bold mt-1 mb-2">Destinos Turísticos em Destaque</h2>
+            <p class="text-muted mb-0">Selecione um destino para consultar história, melhor época para visitação, atrações e valores médios.</p>
+          </div>
+          <div class="col-lg-5 text-lg-end">
+            <div class="btn-group flex-wrap" role="group" aria-label="Filtrar destinos por categoria">
+              <button type="button" class="btn btn-sm btn-sc-primary filter-btn active" data-filter="todos">Todos</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="Praia">Praias</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="Serra">Serra</button>
+              <button type="button" class="btn btn-sm btn-outline-secondary filter-btn" data-filter="Cultura">Parques &amp; Cultura</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4" id="destinosGrid">
+          <!-- Card 1: Praia do Rosa -->
+          <div class="col destino-item" data-category="Praia">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/praia-do-rosa.jpg" class="card-img-top" alt="Praia do Rosa em Imbituba">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Imbituba</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,5</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Praia do Rosa</h3>
+                <p class="card-text text-muted small flex-grow-1">Baía em formato de meia-lua cercada por morros verdes, ideal para surfe, trilhas e avistamento de baleias.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="praia-do-rosa">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2: Beto Carrero World -->
+          <div class="col destino-item" data-category="Cultura">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/beto-carrero.jpg" class="card-img-top" alt="Beto Carrero World em Penha">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Penha</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,6</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Beto Carrero World</h3>
+                <p class="card-text text-muted small flex-grow-1">Complexo de lazer com mais de 100 atrações, áreas temáticas internacionais, zoológico e espetáculos diários.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="beto-carrero">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3: Serra do Rio do Rastro -->
+          <div class="col destino-item" data-category="Serra">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/serra-rio-do-rastro.jpg" class="card-img-top" alt="Serra do Rio do Rastro em Bom Jardim da Serra">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Bom Jardim da Serra</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,8</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Serra do Rio do Rastro</h3>
+                <p class="card-text text-muted small flex-grow-1">Cartão-postal da serra catarinense com mirantes panorâmicos, cânions monumentais e estrada histórica iluminada.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="serra-rio-do-rastro">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4: Balneário Camboriú -->
+          <div class="col destino-item" data-category="Praia">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/balneario-camboriu.jpg" class="card-img-top" alt="Balneário Camboriú em Santa Catarina">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Balneário Camboriú</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,3</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Balneário Camboriú</h3>
+                <p class="card-text text-muted small flex-grow-1">Metrópole litorânea famosa pela faixa de areia revitalizada, bondinhos aéreos, roda-gigante e praias agrestes.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="balneario-camboriu">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 5: Lagoa da Conceição (Florianópolis) -->
+          <div class="col destino-item" data-category="Praia">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/florianopolis.jpg" class="card-img-top" alt="Lagoa da Conceição em Florianópolis">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Florianópolis</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,4</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Lagoa da Conceição</h3>
+                <p class="card-text text-muted small flex-grow-1">Coração turístico da Ilha da Magia, cercado por dunas, mirantes, esportes náuticos e gastronomia açoriana.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="florianopolis">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 6: Morro da Igreja e Pedra Furada (Urubici) -->
+          <div class="col destino-item" data-category="Serra">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/urubici.jpg" class="card-img-top" alt="Pedra Furada e Morro da Igreja em Urubici">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Urubici</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,7</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Morro da Igreja</h3>
+                <p class="card-text text-muted small flex-grow-1">Ponto habitado mais alto do Sul do Brasil (1.822 m), com vista privilegiada para a famosa Pedra Furada.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="urubici">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 7: Rota Enxaimel (Pomerode) -->
+          <div class="col destino-item" data-category="Cultura">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/pomerode.jpg" class="card-img-top" alt="Arquitetura enxaimel em Pomerode">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Pomerode</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,2</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Rota Enxaimel</h3>
+                <p class="card-text text-muted small flex-grow-1">A cidade mais alemã do Brasil preserva dezenas de casas históricas em enxaimel, chocolaterias e museus.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="pomerode">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 8: Praia de Bombinhas -->
+          <div class="col destino-item" data-category="Praia">
+            <article class="card h-100 destination-card border-0 shadow-sm">
+              <img src="assets/img/bombinhas.jpg" class="card-img-top" alt="Águas cristalinas da Praia de Bombinhas">
+              <div class="card-body d-flex flex-column">
+                <div class="d-flex justify-content-between align-items-center mb-2">
+                  <span class="badge bg-sc-soft text-sc-primary"><i class="bi bi-geo-alt-fill me-1"></i>Bombinhas</span>
+                  <span class="small fw-semibold text-warning"><i class="bi bi-star-fill me-1"></i>9,5</span>
+                </div>
+                <h3 class="card-title h5 fw-bold">Praia de Bombinhas</h3>
+                <p class="card-text text-muted small flex-grow-1">Capital do mergulho ecológico em Santa Catarina, conhecida pelas águas verde-esmeralda e enseadas tranquilas.</p>
+                <button type="button" class="btn btn-sc-primary w-100 mt-3" data-bs-toggle="modal" data-bs-target="#modalDestino" data-destino="bombinhas">
+                  Saiba Mais
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="videos" class="py-5 bg-white">
+      <div class="container py-lg-3">
+        <div class="text-center mb-5">
+          <span class="text-uppercase fw-bold text-sc-primary small ls-1">Experiências em Vídeo</span>
+          <h2 class="display-6 fw-bold mt-1 mb-2">Santa Catarina em Movimento</h2>
+          <p class="text-muted col-lg-7 mx-auto mb-0">Confira roteiros audiovisuais que mostram a diversidade entre o litoral catarinense, as tradições culturais e os cenários da serra.</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-lg-3 g-4">
+          <!-- Vídeo 1: Turismo em Santa Catarina -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm video-card">
+              <div class="ratio ratio-16x9 rounded-top overflow-hidden">
+                <iframe src="https://www.youtube.com/embed/vGrjoYvpp14" title="Turismo em Santa Catarina: da praia à serra" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="card-body">
+                <span class="badge bg-danger-subtle text-danger mb-2"><i class="bi bi-youtube me-1"></i>Panorama Estadual</span>
+                <h3 class="h5 fw-bold">Turismo em Santa Catarina</h3>
+                <p class="card-text text-muted small mb-0">Um retrato completo da praia à serra e do campo ao litoral, mostrando o potencial turístico das regiões catarinenses.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vídeo 2: Praias de Santa Catarina -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm video-card">
+              <div class="ratio ratio-16x9 rounded-top overflow-hidden">
+                <iframe src="https://www.youtube.com/embed/PWiU7HenHHo" title="Melhores Praias de Santa Catarina" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="card-body">
+                <span class="badge bg-info-subtle text-info-emphasis mb-2"><i class="bi bi-water me-1"></i>Litoral Catarinense</span>
+                <h3 class="h5 fw-bold">Praias de Santa Catarina</h3>
+                <p class="card-text text-muted small mb-0">Conheça as enseadas, trilhas costeiras e praias mais procuradas do litoral norte, da capital e do sul do estado.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Vídeo 3: Serra Catarinense -->
+          <div class="col">
+            <div class="card h-100 border-0 shadow-sm video-card">
+              <div class="ratio ratio-16x9 rounded-top overflow-hidden">
+                <iframe src="https://www.youtube.com/embed/8XuhhRQchU8" title="Roteiro pela Serra Catarinense" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+              </div>
+              <div class="card-body">
+                <span class="badge bg-success-subtle text-success-emphasis mb-2"><i class="bi bi-tree-fill me-1"></i>Região Serrana</span>
+                <h3 class="h5 fw-bold">Serra Catarinense</h3>
+                <p class="card-text text-muted small mb-0">Subida pela Serra do Rio do Rastro, mirantes em Urubici, cânions e paisagens de altitude da Serra Catarinense.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="informacoes" class="py-5 bg-light">
+      <div class="container py-lg-3">
+        <div class="text-center mb-4">
+          <span class="text-uppercase fw-bold text-sc-primary small ls-1">Dados e Comparativos</span>
+          <h2 class="display-6 fw-bold mt-1 mb-2">Comparação dos Destinos Turísticos</h2>
+          <p class="text-muted col-lg-7 mx-auto">Compare os principais atrativos avaliados pela Secretaria de Turismo para montar seu roteiro ideal em Santa Catarina.</p>
+        </div>
+
+        <!-- Dados Estatísticos Resumidos -->
+        <div class="row row-cols-2 row-cols-lg-4 g-3 mb-4">
+          <div class="col">
+            <div class="card border-0 shadow-sm text-center p-3 h-100">
+              <div class="fs-2 fw-bold text-sc-primary">8</div>
+              <div class="small text-muted fw-medium">Destinos Catalogados</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card border-0 shadow-sm text-center p-3 h-100">
+              <div class="fs-2 fw-bold text-sc-teal">4</div>
+              <div class="small text-muted fw-medium">Regiões Contempladas</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card border-0 shadow-sm text-center p-3 h-100">
+              <div class="fs-2 fw-bold text-warning">9,5</div>
+              <div class="small text-muted fw-medium">Nota Média dos Visitantes</div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card border-0 shadow-sm text-center p-3 h-100">
+              <div class="fs-2 fw-bold text-success">100%</div>
+              <div class="small text-muted fw-medium">Roteiros o Ano Todo</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tabela Responsiva com Cores Alternadas e Hover (Mínimo 8 registros) -->
+        <div class="card border-0 shadow-sm overflow-hidden">
+          <div class="card-body p-0">
+            <div class="table-responsive">
+              <table class="table table-striped table-hover align-middle mb-0">
+                <thead class="table-sc-head">
+                  <tr>
+                    <th scope="col" class="ps-4 py-3">Destino</th>
+                    <th scope="col" class="py-3">Cidade</th>
+                    <th scope="col" class="py-3">Tipo</th>
+                    <th scope="col" class="py-3 text-center pe-4">Nota</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Praia do Rosa</td>
+                    <td>Imbituba</td>
+                    <td><span class="badge bg-info-subtle text-info-emphasis">Praia</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,5</td>
+                  </tr>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Beto Carrero World</td>
+                    <td>Penha</td>
+                    <td><span class="badge bg-warning-subtle text-warning-emphasis">Parque Temático</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,6</td>
+                  </tr>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Serra do Rio do Rastro</td>
+                    <td>Bom Jardim da Serra</td>
+                    <td><span class="badge bg-success-subtle text-success-emphasis">Serra</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,8</td>
+                  </tr>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Balneário Camboriú</td>
+                    <td>Balneário Camboriú</td>
+                    <td><span class="badge bg-info-subtle text-info-emphasis">Praia</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,3</td>
+                  </tr>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Lagoa da Conceição</td>
+                    <td>Florianópolis</td>
+                    <td><span class="badge bg-info-subtle text-info-emphasis">Praia</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,4</td>
+                  </tr>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Morro da Igreja</td>
+                    <td>Urubici</td>
+                    <td><span class="badge bg-success-subtle text-success-emphasis">Serra</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,7</td>
+                  </tr>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Rota Enxaimel</td>
+                    <td>Pomerode</td>
+                    <td><span class="badge bg-secondary-subtle text-secondary-emphasis">Cultura</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,2</td>
+                  </tr>
+                  <tr>
+                    <td class="ps-4 fw-semibold">Praia de Bombinhas</td>
+                    <td>Bombinhas</td>
+                    <td><span class="badge bg-info-subtle text-info-emphasis">Praia</span></td>
+                    <td class="text-center pe-4 fw-bold text-sc-primary">9,5</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contato" class="py-5 cta-section text-white">
+      <div class="container py-lg-3">
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-8">
+            <span class="badge bg-white bg-opacity-25 text-white mb-2 px-3 py-2 rounded-pill">Atendimento ao Turista</span>
+            <h2 class="display-6 fw-bold mb-2">Precisa de ajuda para montar seu roteiro?</h2>
+            <p class="lead text-white-50 mb-0">Fale com a equipe de orientação turística da Secretaria de Turismo de Santa Catarina e receba recomendações personalizadas.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <button type="button" class="btn btn-sc-accent btn-lg px-4 py-3 fw-bold shadow" data-bs-toggle="modal" data-bs-target="#modalContato">
+              <i class="bi bi-envelope-paper-fill me-2"></i>Solicitar Informações
+            </button>
+          </div>
+        </div>
+
+        <!-- Alerta de confirmação exibido após envio do formulário -->
+        <div id="alertaContato" class="alert alert-success alert-dismissible fade d-none mt-4 mb-0" role="alert">
+          <i class="bi bi-check-circle-fill me-2"></i>
+          <strong>Solicitação registrada!</strong> Obrigado pelo contato. Nossa equipe retornará com informações sobre o destino selecionado.
+          <button type="button" class="btn-close" aria-label="Fechar" onclick="fecharAlertaContato()"></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bg-sc-dark text-white pt-5 pb-4">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+        <div class="col-lg-5">
+          <h3 class="h5 fw-bold mb-2">Visita SC — Portal de Turismo</h3>
+          <p class="text-white-50 small mb-1">Protótipo desenvolvido para divulgação dos destinos turísticos de Santa Catarina.</p>
+          <p class="text-white-50 small mb-0">
+            <strong>Curso:</strong> Desenvolvimento Web com IA &bull; Turma 2026.25.75 (Senac Xanxerê)
+          </p>
+        </div>
+
+        <div class="col-lg-4">
+          <p class="small mb-1">
+            <i class="bi bi-person-badge me-2 text-sc-teal"></i>
+            <strong>Autor do projeto:</strong> Gabriel Fratin Lagni
+          </p>
+          <p class="small mb-1">
+            <i class="bi bi-envelope me-2 text-sc-teal"></i>
+            <strong>E-mail:</strong> gabriel.fratinlagni@gmail.com
+          </p>
+          <p class="small text-white-50 mb-0">
+            <i class="bi bi-calendar3 me-2 text-sc-teal"></i>
+            <strong>Ano:</strong> 2026
+          </p>
+        </div>
+
+        <div class="col-lg-3 text-lg-end">
+          <p class="small fw-semibold text-uppercase text-white-50 mb-2">Redes Sociais</p>
+          <div class="d-flex gap-2 justify-content-lg-end">
+            <a href="https://www.instagram.com/gabriel_fratin?igsi=MWFwMDFwYzFxZDRrZA%3D%3D" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-circle social-btn" aria-label="Instagram" title="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/gabriel-lagni-913650410//" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-circle social-btn" aria-label="LinkedIn" title="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://github.com/gtwllegendar" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-circle social-btn" aria-label="GitHub" title="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+            <a href="https://www.facebook.com/gabriel.fratinlagni" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-sm rounded-circle social-btn" aria-label="Facebook" title="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="border-secondary my-4">
+
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center small text-white-50 gap-2">
+        <span>&copy; 2026 Portal Visita SC — Todos os direitos reservados.</span>
+        <span>Desenvolvido com Bootstrap 5 &bull; Gabriel Fratin Lagni</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       4. MODAL DE INFORMAÇÕES DO DESTINO
+  ========================================================== -->
+  <div class="modal fade" id="modalDestino" tabindex="-1" aria-labelledby="modalDestinoTitulo" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-sc-dark text-white">
+          <div>
+            <h2 class="modal-title h4 fw-bold mb-0" id="modalDestinoTitulo">Praia do Rosa</h2>
+            <small class="text-white-50" id="modalDestinoCidade">Imbituba • Santa Catarina</small>
+          </div>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <div class="modal-body p-4">
+          <img id="modalDestinoImagem" src="assets/img/praia-do-rosa.jpg" alt="Imagem ampliada do destino" class="img-fluid rounded-3 w-100 modal-hero-img mb-4">
+
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <div class="p-3 bg-light rounded-3 h-100">
+                <h3 class="h6 fw-bold text-sc-primary mb-1"><i class="bi bi-calendar-check me-2"></i>Melhor Época para Visitação</h3>
+                <p class="small text-muted mb-0" id="modalDestinoEpoca">Dezembro a março para praia e banho; julho a novembro para observação das baleias-francas.</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 bg-light rounded-3 h-100">
+                <h3 class="h6 fw-bold text-sc-primary mb-1"><i class="bi bi-ticket-perforated me-2"></i>Valor Médio de Entrada</h3>
+                <p class="small text-muted mb-0" id="modalDestinoValor">Acesso gratuito às praias e trilhas (estacionamento local entre R$ 20 e R$ 40 na alta temporada).</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="h6 fw-bold text-sc-primary"><i class="bi bi-book me-2"></i>História do Local</h3>
+          <p class="text-muted" id="modalDestinoHistoria">Descoberta por surfistas na década de 1970, a Praia do Rosa transformou-se de vila pesqueira em um dos destinos de ecoturismo mais reconhecidos do mundo.</p>
+
+          <h3 class="h6 fw-bold text-sc-primary mt-3"><i class="bi bi-compass me-2"></i>Principais Atrações</h3>
+          <ul class="list-group list-group-flush" id="modalDestinoAtracoes">
+            <li class="list-group-item px-0"><i class="bi bi-check2-circle text-success me-2"></i>Trilha da Praia Vermelha e Ouvidor</li>
+            <li class="list-group-item px-0"><i class="bi bi-check2-circle text-success me-2"></i>Observação de Baleias-Francas</li>
+            <li class="list-group-item px-0"><i class="bi bi-check2-circle text-success me-2"></i>Lagoa do Meio e Centrinho Gastronômico</li>
+          </ul>
+        </div>
+        <div class="modal-footer bg-light">
+          <button type="button" class="btn btn-outline-primary" id="btnInteresseDestino">
+            <i class="bi bi-send me-1"></i>Tenho interesse neste destino
+          </button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Fechar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       7. MODAL DE CONTATO
+  ========================================================== -->
+  <div class="modal fade" id="modalContato" tabindex="-1" aria-labelledby="modalContatoLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content border-0 shadow">
+        <div class="modal-header bg-sc-dark text-white">
+          <h2 class="modal-title h5 fw-bold" id="modalContatoLabel">
+            <i class="bi bi-chat-dots-fill me-2"></i>Solicitar Informações Turísticas
+          </h2>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Fechar"></button>
+        </div>
+        <form id="formContato" novalidate>
+          <div class="modal-body p-4">
+            <div class="mb-3">
+              <label for="contatoNome" class="form-label fw-semibold">Nome</label>
+              <input type="text" class="form-control" id="contatoNome" placeholder="Digite seu nome completo" required>
+              <div class="invalid-feedback">Por favor, informe seu nome.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="contatoEmail" class="form-label fw-semibold">E-mail</label>
+              <input type="email" class="form-control" id="contatoEmail" placeholder="exemplo@email.com" required>
+              <div class="invalid-feedback">Informe um endereço de e-mail válido.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="contatoTelefone" class="form-label fw-semibold">Telefone</label>
+              <input type="tel" class="form-control" id="contatoTelefone" placeholder="(49) 99999-9999" required>
+              <div class="invalid-feedback">Por favor, informe um telefone de contato.</div>
+            </div>
+
+            <div class="mb-3">
+              <label for="contatoDestino" class="form-label fw-semibold">Destino de interesse</label>
+              <select class="form-select" id="contatoDestino" required>
+                <option value="" selected disabled>Selecione um destino...</option>
+                <option value="Praia do Rosa">Praia do Rosa (Imbituba)</option>
+                <option value="Beto Carrero World">Beto Carrero World (Penha)</option>
+                <option value="Serra do Rio do Rastro">Serra do Rio do Rastro (Bom Jardim da Serra)</option>
+                <option value="Balneário Camboriú">Balneário Camboriú</option>
+                <option value="Lagoa da Conceição">Lagoa da Conceição (Florianópolis)</option>
+                <option value="Morro da Igreja">Morro da Igreja (Urubici)</option>
+                <option value="Rota Enxaimel">Rota Enxaimel (Pomerode)</option>
+                <option value="Praia de Bombinhas">Praia de Bombinhas</option>
+              </select>
+              <div class="invalid-feedback">Selecione um destino de interesse.</div>
+            </div>
+
+            <div class="mb-0">
+              <label for="contatoMensagem" class="form-label fw-semibold">Mensagem</label>
+              <textarea class="form-control" id="contatoMensagem" rows="3" placeholder="Conte quais datas ou dúvidas você tem sobre o roteiro..." required></textarea>
+              <div class="invalid-feedback">Escreva sua mensagem antes de enviar.</div>
+            </div>
+          </div>
+          <div class="modal-footer bg-light">
+            <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-sc-primary">
+              <i class="bi bi-check2-square me-1"></i>Enviar
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <!-- Custom JS -->
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

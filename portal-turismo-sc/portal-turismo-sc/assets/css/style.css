@@ -1,0 +1,175 @@
+:root {
+  --sc-dark: #0b253a;
+  --sc-primary: #0f4c75;
+  --sc-teal: #1b9aaa;
+  --sc-accent: #f4b41a;
+  --sc-soft: #e6f2f8;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Montserrat", system-ui, -apple-system, sans-serif;
+}
+
+.ls-1 {
+  letter-spacing: 0.08em;
+}
+
+/* Cores utilitárias do tema SC */
+.bg-sc-dark {
+  background-color: var(--sc-dark) !important;
+}
+
+.bg-sc-teal {
+  background-color: var(--sc-teal) !important;
+}
+
+.bg-sc-soft {
+  background-color: var(--sc-soft) !important;
+}
+
+.text-sc-primary {
+  color: var(--sc-primary) !important;
+}
+
+.text-sc-teal {
+  color: var(--sc-teal) !important;
+}
+
+.btn-sc-primary {
+  background-color: var(--sc-primary);
+  border-color: var(--sc-primary);
+  color: #ffffff;
+  font-weight: 600;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.btn-sc-primary:hover,
+.btn-sc-primary:focus {
+  background-color: var(--sc-dark);
+  border-color: var(--sc-dark);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.btn-sc-accent {
+  background-color: var(--sc-accent);
+  border-color: var(--sc-accent);
+  color: #111827;
+}
+
+.btn-sc-accent:hover,
+.btn-sc-accent:focus {
+  background-color: #e0a10d;
+  border-color: #e0a10d;
+  color: #111827;
+}
+
+/* Navbar */
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, var(--sc-primary), var(--sc-teal));
+}
+
+.brand-title {
+  font-size: 1.15rem;
+}
+
+.brand-subtitle {
+  font-size: 0.7rem;
+}
+
+.navbar .nav-link {
+  font-weight: 500;
+  border-radius: 0.375rem;
+  padding-inline: 0.85rem !important;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff !important;
+}
+
+/* Carrossel */
+.carousel-item {
+  position: relative;
+}
+
+.carousel-img {
+  height: clamp(380px, 64vh, 600px);
+  object-fit: cover;
+  object-position: center;
+}
+
+.carousel-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(11, 37, 58, 0.88) 0%,
+    rgba(11, 37, 58, 0.45) 50%,
+    rgba(11, 37, 58, 0.2) 100%
+  );
+  pointer-events: none;
+}
+
+.carousel-caption {
+  bottom: 2.5rem;
+  left: 0;
+  right: 0;
+  padding-inline: 1rem;
+  z-index: 2;
+}
+
+/* Cards de destinos e vídeos */
+.destination-card,
+.video-card {
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+  overflow: hidden;
+}
+
+.destination-card:hover,
+.video-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 1rem 2rem rgba(11, 37, 58, 0.12) !important;
+}
+
+.destination-card .card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+/* Tabela comparativa */
+.table-sc-head th {
+  background-color: var(--sc-dark);
+  color: #ffffff;
+  font-weight: 600;
+  border-bottom: 0;
+}
+
+/* Modal */
+.modal-hero-img {
+  max-height: 320px;
+  object-fit: cover;
+}
+
+/* CTA Contato */
+.cta-section {
+  background: linear-gradient(135deg, var(--sc-dark) 0%, var(--sc-primary) 65%, var(--sc-teal) 100%);
+}
+
+/* Botões sociais no rodapé */
+.social-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
